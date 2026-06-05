@@ -1,0 +1,14 @@
+pandas
+playwright
+parsel
+jmespath
+python-dotenv
+requests==2.34.2
+
+# && playwright install
+# uninstall greenlet -y
+# pip install --no-cache-dir --force-reinstall greenlet
+# pip install greenlet==3.0.3
+
+#-----------------#
+#pip install curl_cffi

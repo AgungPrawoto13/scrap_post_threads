@@ -1,0 +1,7 @@
+my-venv
+__pycache__
+.env
+threads_userdata
+linkedin_userdata
+twitter_userdata
+source.json
